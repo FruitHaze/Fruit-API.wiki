@@ -12,21 +12,21 @@ HazeCoins (Coins geben, oder wegnehmen)
                  Coins abfragen vom Spieler
 
 HazeCookie (Cookies geben, oder wegnehmen)
-                  HazeCookie.addCookies(player, cookie)
-                     Cookies geben
+                  HazeCookie.addCookies(player, cookie) [Cookies geben]
+                 
 
-                    HazeCookie.removeCookie(player, cookie)
-                         Cookies wegnehmen
+                    HazeCookie.removeCookie(player, cookie) [Cookies wegnehmen]
+                    
 
-                            HazeCookie.getCookie(player)
-                             Cookies abfragen vom Spieler
+                    HazeCookie.getCookie(player) [Cookies abfragen vom Spieler]
+                    
 
 HazeCustomHeads (Cutom Kopf bekommen ) [Dafür brauchst du ein Link denn bekommst du hier : minecraft-heads.com :]
-                  HazeCustomHeads.giveSkull(link)
+                     HazeCustomHeads.giveSkull(link)
 
 HazePlayerStats (Bann, Mute)
-                    Schaut da bitte selber bisschen durch viel zu viel 
-                       Bei Fragen einfach sich bei mir Melden
+Schaut da bitte selber bisschen durch viel zu viel 
+Bei Fragen einfach sich bei mir Melden
 
 HazeRank (Rang abfragen) [Geht noch nicht] Info = (Tablist und Chat wird selber gesetzt)
 
