@@ -4,12 +4,10 @@ HazeActionBar (Sende einen Text pber die Itembar)
 
 HazeCoins (Coins geben, oder wegnehmen)
 
-                HazeCoins.addCoins(player, coins)
-                Coins Hinzufügen
-                HazeCoins.removeCoins(player, coins)
-                Coins wegnehmen
-                HazeCoins.getCoins(player)
-                Coins abfragen vom Spieler
+                HazeCoins.addCoins(player, coins) [Coins Hinzufügen]
+                HazeCoins.removeCoins(player, coins) [Coins wegnehmen]
+                HazeCoins.getCoins(player) [Coins abfragen vom Spieler]
+               
 
 HazeCookie (Cookies geben, oder wegnehmen)
 
@@ -23,8 +21,9 @@ HazeCustomHeads (Cutom Kopf bekommen ) [Dafür brauchst du ein Link denn bekomms
               HazeCustomHeads.giveSkull(link)
 
 HazePlayerStats (Bann, Mute)
-Schaut da bitte selber bisschen durch viel zu viel 
-Bei Fragen einfach sich bei mir Melden
+
+             Schaut da bitte selber bisschen durch viel zu viel 
+             Bei Fragen einfach sich bei mir Melden
 
 HazeRank (Rang abfragen) [Geht noch nicht] Info = (Tablist und Chat wird selber gesetzt)
 
