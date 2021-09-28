@@ -1,4 +1,4 @@
-HazeActionBar (Sende einen Text pber die Itembar)
+HazeActionBar (Sende einen Text über die Itembar)
 
         HazeActionBar.sendActionBar(player, text)
 
@@ -20,11 +20,11 @@ HazeCustomHeads (Cutom Kopf bekommen ) [Dafür brauchst du ein Link denn bekomms
 
               HazeCustomHeads.giveSkull(link)
 
-HazePlayerStats (Bann, Mute)
+HazePlayerStats (Bann, Mute [setzen/remove/ändern/grund ändern grund löschen ban löschen])
 
              Schaut da bitte selber bisschen durch viel zu viel 
              Bei Fragen einfach sich bei mir Melden
 
 HazeRank (Rang abfragen) [Geht noch nicht] Info = (Tablist und Chat wird selber gesetzt)
 
-HazeTeamStats (Wieder Selber schauen <3)
+HazeTeamStats (Wieder Selber schauen <3) [Bei Jedem Teammietglied werden seine Ban/Mutes gespeichert.]
